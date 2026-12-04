@@ -1,6 +1,6 @@
 cask "mthinlinc" do
-  version "1.0.1"
-  sha256 "c138c07eb62e2c1f9a9093df0fe727a5b808ec5af052510f7954c141478438b0"
+  version "1.0.2"
+  sha256 "15a7339d4823df802a44b458c98925873e232dcf73eccde18ab765afc4eff340"
 
   url "https://github.com/ornlneutronimaging/homebrew-mthinlinc/releases/download/v#{version}/mThinLinc-#{version}.zip"
   name "mThinLinc"
